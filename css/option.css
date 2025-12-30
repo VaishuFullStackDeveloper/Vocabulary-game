@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+  }
+  
+  /* Dark background like first page */
+  body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #020617, #0b122e);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 0;
+  }
+  
+  /* Outer container to center card */
+  .page-container {
+    width: 95%;
+    max-width: 950px;
+  }
+  
+  /* Inner card container like first page */
+  .container {
+    width: 100%;
+    padding: 30px;
+    background: white;      /* white card like first page */
+    border-radius: 34px;
+    box-shadow: 0 35px 55px rgba(0,0,0,.55);
+    border: 1px solid rgba(0,0,0,0.05);
+    text-align: center;
+  }
+  
+  /* Header */
+  .header h2 {
+    font-size: 32px;
+    color: #1f1f1f;   /* dark text for white background */
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  /* Search box */
+  #searchInput {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 17px;
+    margin-bottom: 25px;
+  }
+  
+  /* Grid */
+  .topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+  }
+  
+  /* Topic Card */
+  .topic-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  
+  .topic-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    filter: brightness(0.85);
+    transition: transform .3s ease, filter .3s ease;
+  }
+  
+  .topic-card span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    color: #2563eb;  /* blue highlight like first page */
+    font-weight: 600;
+    font-size: 22px;
+  }
+  
+  /* Hover effect */
+  .topic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(37,99,235,.35);
+  }
+  
+  .topic-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.95);
+  }
+  

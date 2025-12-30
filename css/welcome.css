@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Background */
+body {
+  min-height: 100vh;                 
+  background: linear-gradient(180deg, #020617, #0b122e);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+/* Layout */
+.container {
+  width: 95%;
+  max-width: 900px;
+  min-height: 110vh;
+  padding: 24px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.logo .icon {
+  background: white;
+  padding: 10px;
+  border-radius: 16px;
+  font-size: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.logo h2 {
+  font-size: 40px;
+  color:rgb(43, 43, 67);
+  font-weight: 700;
+  
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 34px;
+  padding: 30px;
+  box-shadow: 0 35px 55px rgba(0,0,0,.55);
+  border: 1px solid rgba(255,255,255,0.05);
+  text-align: center;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* Image */
+.card-img {
+  width: 100%;
+  height: 360px;
+  border-radius: 24px;
+  object-fit: cover;
+  margin-bottom: 16px;
+  filter: brightness(.92);
+}
+
+/* Headings */
+h1 {
+  font-size: 30px;
+  color:black;
+  margin-bottom: 10px;
+}
+
+h1 span {
+  color: #60a5fa;
+}
+
+/* Text */
+.card p {
+  color: black;
+  margin-bottom: 20px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  box-shadow: 0 20px 30px rgba(37,99,235,.35);
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
